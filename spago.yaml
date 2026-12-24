@@ -1,0 +1,48 @@
+package:
+  name: foreign
+  dependencies:
+    - either
+    - functions
+    - identity
+    - integers
+    - lists
+    - maybe
+    - prelude
+    - strings
+    - transformers
+  test:
+    main: Test.Main
+    dependencies:
+      - arrays
+      - assert
+      - console
+      - effect
+      - nonempty
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arrays:
+      git: "https://github.com/0x000000000000000000001/pypurs-arrays.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    functions:
+      git: "https://github.com/0x000000000000000000001/pypurs-functions.git"
+      ref: "main"
+    integers:
+      git: "https://github.com/0x000000000000000000001/pypurs-integers.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    strings:
+      git: "https://github.com/0x000000000000000000001/pypurs-strings.git"
+      ref: "main"
